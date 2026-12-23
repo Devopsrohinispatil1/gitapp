@@ -1,0 +1,1 @@
+[![Build Status](https://dev.azure.com/v-ropati/AgileProject/_apis/build/status%2FDevopsrohinispatil1.gitapp?branchName=main)](https://dev.azure.com/v-ropati/AgileProject/_build/latest?definitionId=5&branchName=main)
